@@ -1,0 +1,3 @@
+# FRIENDS CHAOS Online V2
+Requires Node.js 18+. Run `npm start`, then open http://localhost:3000.
+For public hosting: upload these files to a GitHub repository, create a Render Web Service from that repository, choose Node, build command `npm install`, start command `npm start`. Share the resulting HTTPS URL. Each player joins with a nickname and room code or invite link. Host starts with 2–20 players. Rematch retains question history in the room until the server restarts. QR images use an external QR service. Rooms are held in memory; use one server instance. Impostor clues are spoken using a separate voice call. Some answer choices are English.
